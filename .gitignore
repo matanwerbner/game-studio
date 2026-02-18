@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+games/
+jobs/
+frontend/node_modules/
+frontend/dist/
+*.tmp
